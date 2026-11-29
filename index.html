@@ -257,6 +257,17 @@
         @media (max-width: 359px) {
             .stretched-text { font-size: 3.6vw; }
         }
+
+        /* shared site nav: same on /, /portfolio and the essay */
+        .site-nav { position:absolute; top:18px; right:32px; z-index:3; display:flex; gap:14px;
+          font-family:'Times New Roman', Times, serif; font-size:0.7rem; line-height:1.2; }
+        .site-nav a { color:#fff; text-decoration:underline; text-underline-offset:2px; }
+        .site-nav a:hover { color:rgba(255,255,255,0.72); }
+        .site-nav span { color:rgba(255,255,255,0.52); }
+        @media (max-width:600px) { .site-nav { top:14px; right:16px; gap:12px; } }
+        @media print { .site-nav { display:none; } }
+        .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+        @media (max-width:600px) { .header { top:40px; } }
     </style>
 </head>
 <body>
@@ -265,7 +276,7 @@
         <p>Screenplays by Nicholas Griffo</p>
     </section>
 
-    <a class="portfolio-link" href="/portfolio">Portfolio</a>
+    <nav class="site-nav" aria-label="Site"><span aria-current="page">Screenplays</span><a href="/portfolio">Work</a><a href="/human-case-for-deep-tech">Essay</a><a href="/portfolio#contact">Contact</a></nav>
 
     <div class="container">
 
